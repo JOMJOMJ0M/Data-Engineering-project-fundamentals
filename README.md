@@ -1,6 +1,6 @@
 # League of Legends Data Engineering Project
 
-My attempt of a simple data engineering project to get used to the typical DE workflow. This was purely fore practicing core data engineering fundamentals using Python, PostgreSQL, raw JSON files, and SQL
+My attempt of a simple data engineering project to get used to the typical DE workflow. This was purely for practicing core data engineering fundamentals using Python, PostgreSQL, raw JSON files, and SQL
 
 The current version loads a raw League of legends-style JSON file into PostgreSQL tables and prevents duplicate inserts using primary keys, unique constraints and 'ON CONFLICT DO NOTHING'.
 
