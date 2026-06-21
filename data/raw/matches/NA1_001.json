@@ -1,0 +1,25 @@
+{
+  "match_id": "NA1_001",
+  "game_duration_seconds": 1820,
+  "game_mode": "CLASSIC",
+  "participants": [
+    {
+      "summoner_name": "jomjomjom",
+      "champion_name": "Briar",
+      "team_id": 100,
+      "kills": 12,
+      "deaths": 4,
+      "assists": 8,
+      "win": true
+    },
+    {
+      "summoner_name": "enemyjg",
+      "champion_name": "Nocturne",
+      "team_id": 200,
+      "kills": 7,
+      "deaths": 9,
+      "assists": 5,
+      "win": false
+    }
+  ]
+}
